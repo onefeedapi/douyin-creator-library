@@ -1,0 +1,11 @@
+.env*
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+*.sqlite*
+state.json
+results.csv
+feed.xml
+new.csv

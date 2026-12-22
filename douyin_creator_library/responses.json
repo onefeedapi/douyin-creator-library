@@ -1,0 +1,68 @@
+[
+  {
+    "code": "ok",
+    "data": {
+      "items": [
+        {
+          "id": "1",
+          "caption": "开箱",
+          "metrics": {
+            "likes": 1
+          },
+          "published_at": "2026-01-01T00:00:00Z"
+        },
+        {
+          "id": "2",
+          "caption": "通勤测试",
+          "metrics": {
+            "likes": 2
+          },
+          "published_at": "2026-01-01T00:00:00Z"
+        }
+      ]
+    },
+    "page": {
+      "has_more": true,
+      "next_cursor": "sample-page-two"
+    },
+    "meta": {
+      "billing": {
+        "currency": "USD",
+        "amount": "0.002"
+      }
+    }
+  },
+  {
+    "code": "ok",
+    "data": {
+      "items": [
+        {
+          "id": "2",
+          "caption": "通勤测试",
+          "metrics": {
+            "likes": 2
+          },
+          "published_at": "2026-01-01T00:00:00Z"
+        },
+        {
+          "id": "3",
+          "caption": "夜景",
+          "metrics": {
+            "likes": 3
+          },
+          "published_at": "2026-01-01T00:00:00Z"
+        }
+      ]
+    },
+    "page": {
+      "has_more": false,
+      "next_cursor": null
+    },
+    "meta": {
+      "billing": {
+        "currency": "USD",
+        "amount": "0.002"
+      }
+    }
+  }
+]
