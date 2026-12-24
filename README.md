@@ -1,5 +1,9 @@
 # 抖音达人作品追踪 · OneFeedAPI
 
+作品同步按请求分别结算。失败的请求不扣费，已成功的页面仍独立计费。成功返回空列表可能产生费用。重试前先核对请求号和[价目表](https://onefeedapi.com/zh/pricing/)。
+
+Failed requests are free. Previously successful pages are billed individually, including empty pages where applicable. Check the request ID and [pricing](https://onefeedapi.com/pricing/) before retrying.
+
 [English](README.en.md) · [API](https://onefeedapi.com/zh/apis/douyin/users/videos/list/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [Pricing](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [API Key](https://onefeedapi.com/console/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library)
 
 同一作品的标题可能改动。比较两次快照时按作品 ID 识别新增条目，保留新快照的标题。播放量留空表示没有提供数据，不能按零播放筛掉。
