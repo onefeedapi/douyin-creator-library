@@ -4,6 +4,29 @@
 
 A changed caption is still the same video. Compare by video ID and retain the newer metadata. A missing view count is unknown, so keep the row when reviewing low reach.
 
+<!-- task-install -->
+
+## Check gaps in a series
+
+[Review instructions](https://github.com/onefeedapi/skills/tree/main/douyin-posting-cadence)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-posting-cadence
+```
+
+Episodes 1 and 2 appeared on Monday and 4 on Wednesday. Count two active days. A missing episode in the export does not establish deletion.
+
+<details>
+<summary>Other tasks — choose one command</summary>
+
+[douyin-series-gaps](https://github.com/onefeedapi/skills/tree/main/douyin-series-gaps)
+
+`npx skills add onefeedapi/skills --skill douyin-series-gaps`
+
+</details>
+
+<!-- /task-install -->
+
 ## Offline trial
 
 Use Python 3.9 or later. The default run uses bundled fixtures. Merging identical snapshots leaves only the header in new.csv.

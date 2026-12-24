@@ -8,6 +8,31 @@ Failed requests are free. Previously successful pages are billed individually, i
 
 同一作品的标题可能改动。比较两次快照时按作品 ID 识别新增条目，保留新快照的标题。播放量留空表示没有提供数据，不能按零播放筛掉。
 
+<!-- task-install -->
+
+## 更新频率与断更判断 · Check gaps in a series
+
+[查看技能说明 · Review instructions](https://github.com/onefeedapi/skills/tree/main/douyin-posting-cadence)
+
+```sh
+npx skills add onefeedapi/skills --skill douyin-posting-cadence
+```
+
+仅用作品目录。周一两条、周三一条，集号 1、2、4。报告两个活跃日，第三集标为待查，不能断言已删除。
+
+Episodes 1 and 2 appeared on Monday and 4 on Wednesday. Count two active days. A missing episode in the export does not establish deletion.
+
+<details>
+<summary>其他任务 · Choose one command</summary>
+
+[抖音连载缺集检查 · douyin-series-gaps](https://github.com/onefeedapi/skills/tree/main/douyin-series-gaps)
+
+`npx skills add onefeedapi/skills --skill douyin-series-gaps`
+
+</details>
+
+<!-- /task-install -->
+
 ## 离线演示
 
 需要 Python 3.9 或更高版本。安装后默认读取本地模拟数据。把同一份结果合并两次，new.csv 应只有表头。
