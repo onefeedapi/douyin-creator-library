@@ -4,7 +4,7 @@
 
 Failed requests are free. Previously successful pages are billed individually, including empty pages where applicable. Check the request ID and [pricing](https://onefeedapi.com/pricing/) before retrying.
 
-[English](README.en.md) · [API](https://onefeedapi.com/zh/apis/douyin/users/videos/list/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [Pricing](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [API Key](https://onefeedapi.com/console/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library)
+[English](README.en.md) · [API](https://onefeedapi.com/zh/apis/douyin/users/videos/list/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [Pricing](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [API Key](https://onefeedapi.com/console/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library&capability=douyin.users.videos.list)
 
 同一作品的标题可能改动。比较两次快照时按作品 ID 识别新增条目，保留新快照的标题。播放量留空表示没有提供数据，不能按零播放筛掉。
 

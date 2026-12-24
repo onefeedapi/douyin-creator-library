@@ -1,6 +1,6 @@
 # Douyin creator video library · OneFeedAPI
 
-[中文](README.md) · [API](https://onefeedapi.com/apis/douyin/users/videos/list/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [API Key](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library)
+[中文](README.md) · [API](https://onefeedapi.com/apis/douyin/users/videos/list/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library) · [API Key](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=readme&utm_campaign=douyin-creator-library&capability=douyin.users.videos.list)
 
 A changed caption is still the same video. Compare by video ID and retain the newer metadata. A missing view count is unknown, so keep the row when reviewing low reach.
 
